@@ -1,10 +1,10 @@
 #include <stdio.h>
 int main() {
-    int num1, num2, sum;
-    printf("Enter first number: ");
-    scanf("%d", &num1);
-    printf("Enter second number: ");
-    scanf("%d", &num2);
+    int num1=10, num2=20, sum;
+    // printf("Enter first number: ");
+    // scanf("%d", &num1);
+    // printf("Enter second number: ");
+    // scanf("%d", &num2);
     sum = num1 + num2;
     printf("Sum = %d\n", sum);
     return 0;
